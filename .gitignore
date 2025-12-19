@@ -1,2 +1,7 @@
 .cargo/
 target/
+
+
+# Added by cargo
+
+/target
